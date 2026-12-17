@@ -52,6 +52,7 @@ a{color:inherit}
 .stat b{display:block;font-size:25px;font-weight:800;letter-spacing:.01em;line-height:1.05;color:var(--accent)}
 .stat span{display:block;font-size:8.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-top:5px;line-height:1.3;color:var(--muted)}
 
+.bio{padding:.05in var(--gutter) .16in;font-size:10.5px;line-height:1.55;color:var(--ink)}
 .cols{flex:1;display:flex;padding:.24in var(--gutter) .1in;gap:.42in}
 .main{flex:1.35}
 .side{flex:1;border-left:1px solid var(--line);padding-left:.3in}
@@ -76,6 +77,11 @@ a{color:inherit}
 .foot a:hover,.foot a:focus-visible{color:var(--accent)}
 .listen{font-size:10px;line-height:1.7;color:var(--muted)}
 .listen .trk{font-size:15px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:2px}
+.listen{display:flex;align-items:center;gap:.18in;margin-bottom:.06in}
+.main .listen a{color:var(--ink);text-decoration:none}
+.listen .songs b{color:var(--ink)}
+.listen .thumb{flex-shrink:0;display:block;width:1.3in;border-radius:3px;overflow:hidden}
+.listen .thumb img{width:100%;display:block}
 .contact{text-align:right;font-size:10px;line-height:1.7;color:var(--muted)}
 .contact .em{font-size:12.5px;font-weight:700;color:var(--accent)}
 .qrwrap{flex-shrink:0;text-align:center}
@@ -108,7 +114,9 @@ a{color:inherit}
   .pill{font-size:11px;padding:5px 11px;margin:0 6px 8px 0}
   .foot{flex-direction:column;align-items:flex-start;gap:22px;padding:26px 0 36px}
   .foot .lbl{font-size:11px;margin-bottom:6px}
-  .listen{font-size:15.5px;line-height:1.9}
+  .listen{font-size:15.5px;line-height:1.9;flex-direction:column;align-items:flex-start;gap:14px}
+  .listen .thumb{width:100%;max-width:340px}
+  .bio{font-size:16px;line-height:1.6;padding:0 var(--gutter) 26px}
   .listen .trk{font-size:22px}
   .listen a,.contact a{text-decoration:underline;text-underline-offset:3px}
   .contact{text-align:left;font-size:15.5px;line-height:1.8}
@@ -129,7 +137,7 @@ a{color:inherit}
 <div class="bar">
   <a href="index.html">← patgillespie.ca</a>
   <div class="acts">
-    <a href="https://www.youtube.com/watch?v=49HNzmJKP4Q">Watch</a>
+    <a href="https://www.youtube.com/watch?v=oVsrKyqmMvg">Watch</a>
     <a href="music.html">Listen</a>
     <a href="tour.html">Tour</a>
     <a href="mailto:bookings@patgillespie.ca">Book</a>
@@ -152,23 +160,32 @@ a{color:inherit}
     <div class="loc">Moncton · New Brunswick<br>Est. 2023 · EN / FR</div>
   </div>
 
+  <p class="bio">The Pat Gillespie Band is a four-piece folk rock band out of Moncton, New Brunswick. Their music is filled with the colours of the Canadian and East Coast music scene — some Blue Rodeo in "Lakewood Drive", an East Coast kitchen party in "Virginia", and modern Canadiana in "Stranger". Fronted by Pat Gillespie's powerful vocals, the band has played 100+ shows this year and passed 60,000 streams since their first release in October 2025.</p>
+
   <div class="stats">
     <div class="stat"><b>100+</b><span>Shows in 2026</span></div>
-    <div class="stat"><b>50,000+</b><span>Streams since Oct 2025</span></div>
+    <div class="stat"><b>60,000+</b><span>Streams since Oct 2025</span></div>
     <div class="stat"><b>8,000+</b><span>Followers</span></div>
   </div>
 
   <div class="cols">
     <div class="main">
-      <div class="eyebrow">2026 Season</div>
+      <div class="eyebrow">Listen</div>
+      <div class="listen">
+        <a class="thumb" href="https://www.youtube.com/watch?v=oVsrKyqmMvg"><img src="images/lakewood-live.jpg" alt="Lakewood Drive — live from an amphitheatre"></a>
+        <div class="songs">
+          <a href="https://www.youtube.com/watch?v=oVsrKyqmMvg"><b>Lakewood Drive</b> — live performance</a><br>
+          <a href="https://open.spotify.com/track/63GWzcgKw2CeRxVqKL5mK0"><b>Virginia</b></a> · <a href="https://open.spotify.com/track/2WbwiKcEDkiiVWWoDj4y3g"><b>Stranger</b> — latest single</a><br>
+          <a href="https://open.spotify.com/artist/79b18KLuGdHEQD4Qkzj2lD">Full catalogue — Spotify</a>
+        </div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:.2in">2026 Season</div>
 
       <div class="gig"><div class="ev">Summer Nights Festival — Riverview, NB<em>Shared bill with Big Sugar and Sloan</em></div><div class="yr">JUL</div></div>
-      <div class="gig"><div class="ev">Island Fest-îles — Lamèque, NB<em>Shared bill with Dean Brody and Les Gars du Nord</em></div><div class="yr">JUL</div></div>
+      <div class="gig"><div class="ev">Island Fest-îles — Lamèque, NB<em>Shared bill with Dean Brody</em></div><div class="yr">JUL</div></div>
       <div class="gig"><div class="ev">Oktoberfest des Acadiens — Bertrand, NB<em>Two nights · shared bill with Trooper</em></div><div class="yr">SEP</div></div>
-      <div class="gig"><div class="ev">Tracadie Ribfest — Tracadie, NB<em>Inaugural edition</em></div><div class="yr">JUL</div></div>
       <div class="gig"><div class="ev">Music NB Week — Moncton, NB<em>Official showcase artist</em></div><div class="yr">OCT</div></div>
-      <div class="gig"><div class="ev">UNB Hill Fest · StFX Homecoming<em>University main stages — Fredericton, NB and Antigonish, NS</em></div><div class="yr">FALL</div></div>
-      <div class="gig"><div class="ev">Festival des Huîtres · Quai à Bouctouche · Canada Day<em>Municipal and community main stages — Maisonnette, Bouctouche, Dieppe, Salisbury</em></div><div class="yr">2026</div></div>
     </div>
 
     <div class="side">
@@ -188,7 +205,7 @@ a{color:inherit}
       <div class="fmt" style="margin-top:6px">Full production available.</div>
 
       <div class="eyebrow">Original music</div>
-      <div class="fmt">Debut EP <em>Lakewood Drive</em> (Oct 2025) has passed 36,000 streams on Spotify, with roughly 10,000 unique listeners across 96 countries. New singles are released regularly, with the support of Music NB.</div>
+      <div class="fmt">Debut EP <em>Lakewood Drive</em> (Oct 2025) has passed 44,000 streams across Spotify and Apple Music, with roughly 10,000 unique listeners across 96 countries. New singles are released regularly, with the support of Music NB.</div>
 
       <div class="eyebrow">Also on file</div>
       <div class="fmt">Stage plot, input list, tech and hospitality rider available on confirmation.</div>
@@ -196,20 +213,13 @@ a{color:inherit}
   </div>
 
   <div class="foot">
-    <div class="listen">
-      <div class="lbl">New single · October 16</div>
-      <div class="trk">Stranger</div>
-      <a href="https://distrokid.com/hyperfollow/patgillespie/stranger">Spotify · Apple Music · all platforms</a><br>
-      <a href="https://www.youtube.com/watch?v=49HNzmJKP4Q">Promo video — youtube.com/@patjgillespie</a>
-    </div>
-    <div class="qrwrap">
-      <div class="qr"><img src="images/epk-qr.png" alt="QR code for patgillespie.ca/epk"></div>
-      <div class="qrcap">PATGILLESPIE.CA/EPK</div>
+    <div class="contact" style="text-align:left">
+      <div class="lbl">Online</div>
+      patgillespie.ca · @patjgillespie
     </div>
     <div class="contact">
       <div class="lbl">Bookings</div>
-      <a class="em" href="mailto:bookings@patgillespie.ca">Bookings@patgillespie.ca</a><br>
-      patgillespie.ca · @patjgillespie
+      <a class="em" href="mailto:bookings@patgillespie.ca">Bookings@patgillespie.ca</a>
     </div>
   </div>
 
